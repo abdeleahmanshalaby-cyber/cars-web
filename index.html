@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="متجر السيارات الفاخرة - أفضل تشكيلة سيارات فاخرة بأسعار منافسة">
+    <meta name="keywords" content="سيارات, فاخرة, BMW, Mercedes, Audi, Porsche">
+    <title>متجر السيارات الفاخرة - اختر سيارتك الحلم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🏎️</span>
+                <span class="logo-text">السيارات الفاخرة</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#cars">السيارات</a></li>
+                <li><a href="#features">المميزات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                اختر سيارتك <span class="highlight">الحلم</span>
+            </h1>
+            <p class="hero-subtitle">
+                أفضل تشكيلة من السيارات الفاخرة العالمية بأسعار منافسة وضمانات شاملة
+            </p>
+            <button class="btn btn-primary hero-btn">
+                <span class="btn-text">استعرض السيارات</span>
+                <span class="btn-arrow">→</span>
+            </button>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">سيارة مباعة</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">رضا العملاء</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">15+</div>
+                <div class="stat-label">سنة خبرة</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cars" class="cars-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>السيارات المتوفرة</h2>
+                <p class="section-subtitle">اختر من أفضل السيارات الفاخرة العالمية</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="luxury">فاخرة</button>
+                <button class="filter-btn" data-filter="sports">رياضية</button>
+                <button class="filter-btn" data-filter="suv">SUV</button>
+            </div>
+
+            <div class="cars-grid">
+              
+                <div class="car-card" data-category="suv">
+                    <div class="car-image">
+                        <img src="./BMW X7.jfif" alt="BMW X7 2024">
+                        <div class="car-overlay">
+                            <button class="btn btn-overlay">عرض سريع</button>
+                        </div>
+                        <span class="badge badge-new">جديد</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <div>
+                                <h3>BMW X7</h3>
+                                <p class="car-year">2024</p>
+                            </div>
+                            <div class="car-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">(45)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="specs">
+                            <span class="spec-item">
+                                <span class="spec-icon">🔧</span>
+                                محرك V8
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">⛽</span>
+                                15 كم/لتر
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">🏎️</span>
+                                250 كم/س
+                            </span>
+                        </div>
+
+                        <div class="car-description">
+                            <p>سيارة فاخرة بتصميم عصري وأداء قوي مع أحدث التقنيات</p>
+                        </div>
+
+                        <div class="price-section">
+                            <span class="price">850,000 ر.س</span>
+                            <span class="original-price">950,000 ر.س</span>
+                        </div>
+
+                        <div class="card-buttons">
+                            <button class="btn btn-secondary">معلومات أكثر</button>
+                            <button class="btn btn-primary">اشتري الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="./Mercedes-Benz S500.jfif" alt="Mercedes-Benz S500 2023">
+                        <div class="car-overlay">
+                            <button class="btn btn-overlay">عرض سريع</button>
+                        </div>
+                        <span class="badge badge-discount">خصم 10%</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <div>
+                                <h3>Mercedes-Benz S500</h3>
+                                <p class="car-year">2023</p>
+                            </div>
+                            <div class="car-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">(38)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="specs">
+                            <span class="spec-item">
+                                <span class="spec-icon">🔧</span>
+                                محرك V12
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">⛽</span>
+                                12 كم/لتر
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">🏎️</span>
+                                280 كم/س
+                            </span>
+                        </div>
+
+                        <div class="car-description">
+                            <p>سيارة الفخامة الحقيقية مع أعلى مستويات الراحة والأمان</p>
+                        </div>
+
+                        <div class="price-section">
+                            <span class="price">950,000 ر.س</span>
+                            <span class="original-price">1,050,000 ر.س</span>
+                        </div>
+
+                        <div class="card-buttons">
+                            <button class="btn btn-secondary">معلومات أكثر</button>
+                            <button class="btn btn-primary">اشتري الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Car Card 3 - Audi A8 -->
+                <div class="car-card" data-category="luxury">
+                    <div class="car-image">
+                        <img src="./Audi A8.jfif" alt="Audi A8 2024">
+                        <div class="car-overlay">
+                            <button class="btn btn-overlay">عرض سريع</button>
+                        </div>
+                        <span class="badge badge-new">جديد</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <div>
+                                <h3>Audi A8</h3>
+                                <p class="car-year">2024</p>
+                            </div>
+                            <div class="car-rating">
+                                <span class="stars">⭐⭐⭐⭐</span>
+                                <span class="rating-text">(52)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="specs">
+                            <span class="spec-item">
+                                <span class="spec-icon">🔧</span>
+                                محرك V6
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">⛽</span>
+                                14 كم/لتر
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">🏎️</span>
+                                260 كم/س
+                            </span>
+                        </div>
+
+                        <div class="car-description">
+                            <p>تكنولوجيا الذكاء الاصطناعي مع الأداء الديناميكي المتفوق</p>
+                        </div>
+
+                        <div class="price-section">
+                            <span class="price">780,000 ر.س</span>
+                            <span class="original-price">850,000 ر.س</span>
+                        </div>
+
+                        <div class="card-buttons">
+                            <button class="btn btn-secondary">معلومات أكثر</button>
+                            <button class="btn btn-primary">اشتري الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="sports">
+                    <div class="car-image">
+                        <img src="./Porsche 911.jfif" alt="Porsche 911 2023">
+                        <div class="car-overlay">
+                            <button class="btn btn-overlay">عرض سريع</button>
+                        </div>
+                        <span class="badge badge-discount">خصم 15%</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <div>
+                                <h3>Porsche 911</h3>
+                                <p class="car-year">2023</p>
+                            </div>
+                            <div class="car-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">(67)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="specs">
+                            <span class="spec-item">
+                                <span class="spec-icon">🔧</span>
+                                محرك Turbo
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">⛽</span>
+                                10 كم/لتر
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">🏎️</span>
+                                320 كم/س
+                            </span>
+                        </div>
+
+                        <div class="car-description">
+                            <p>سيارة رياضية بأداء خارق مع تصميم أيقوني عالمي</p>
+                        </div>
+
+                        <div class="price-section">
+                            <span class="price">1,200,000 ر.س</span>
+                            <span class="original-price">1,400,000 ر.س</span>
+                        </div>
+
+                        <div class="card-buttons">
+                            <button class="btn btn-secondary">معلومات أكثر</button>
+                            <button class="btn btn-primary">اشتري الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="car-card" data-category="suv">
+                    <div class="car-image">
+                        <img src="./Lexus LX.jfif" alt="Lexus LX 2024">
+                        <div class="car-overlay">
+                            <button class="btn btn-overlay">عرض سريع</button>
+                        </div>
+                        <span class="badge badge-new">جديد</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <div>
+                                <h3>Lexus LX</h3>
+                                <p class="car-year">2024</p>
+                            </div>
+                            <div class="car-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">(41)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="specs">
+                            <span class="spec-item">
+                                <span class="spec-icon">🔧</span>
+                                V8 Hybrid
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">⛽</span>
+                                13 كم/لتر
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">🏎️</span>
+                                240 كم/س
+                            </span>
+                        </div>
+
+                        <div class="car-description">
+                            <p>تجربة فاخرة صديقة للبيئة مع تقنيات هجينة متقدمة</p>
+                        </div>
+
+                        <div class="price-section">
+                            <span class="price">920,000 ر.س</span>
+                            <span class="original-price">1,000,000 ر.س</span>
+                        </div>
+
+                        <div class="card-buttons">
+                            <button class="btn btn-secondary">معلومات أكثر</button>
+                            <button class="btn btn-primary">اشتري الآن</button>
+                        </div>
+                    </div>
+                </div>
+
+   
+                <div class="car-card" data-category="suv">
+                    <div class="car-image">
+                        <img src="./Range Rover.jfif" alt="Range Rover 2023">
+                        <div class="car-overlay">
+                            <button class="btn btn-overlay">عرض سريع</button>
+                        </div>
+                        <span class="badge badge-discount">خصم 5%</span>
+                    </div>
+                    <div class="car-info">
+                        <div class="car-header">
+                            <div>
+                                <h3>Range Rover</h3>
+                                <p class="car-year">2023</p>
+                            </div>
+                            <div class="car-rating">
+                                <span class="stars">⭐⭐⭐⭐⭐</span>
+                                <span class="rating-text">(35)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="specs">
+                            <span class="spec-item">
+                                <span class="spec-icon">🔧</span>
+                                محرك V8
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">⛽</span>
+                                11 كم/لتر
+                            </span>
+                            <span class="spec-item">
+                                <span class="spec-icon">🏎️</span>
+                                230 كم/س
+                            </span>
+                        </div>
+
+                        <div class="car-description">
+                            <p>سيارة دفع رباعي فاخرة مع قدرات طرق وعرة عالية</p>
+                        </div>
+
+                        <div class="price-section">
+                            <span class="price">880,000 ر.س</span>
+                            <span class="original-price">920,000 ر.س</span>
+                        </div>
+
+                        <div class="card-buttons">
+                            <button class="btn btn-secondary">معلومات أكثر</button>
+                            <button class="btn btn-primary">اشتري الآن</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>لماذا تختارنا؟</h2>
+                <p class="section-subtitle">نحن نقدم أفضل خدمة وجودة في السوق</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">✅</span>
+                    </div>
+                    <h3>سيارات أصلية 100%</h3>
+                    <p>كل السيارات مفحوصة بعناية فائقة ومضمونة من المصنع</p>
+                    <ul class="feature-list">
+                        <li>فحص شامل</li>
+                        <li>ضمان أصالة</li>
+                        <li>توثيق كامل</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">💰</span>
+                    </div>
+                    <h3>أسعار منافسة جداً</h3>
+                    <p>أفضل الأسعار في السوق مع تسهيلات دفع ممتازة</p>
+                    <ul class="feature-list">
+                        <li>أسعار بدون وسيط</li>
+                        <li>تقسيط مرن</li>
+                        <li>عروض خاصة</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">🛡️</span>
+                    </div>
+                    <h3>ضمان شامل</h3>
+                    <p>ضمان شامل على جميع السيارات مع خدمة ما بعد البيع</p>
+                    <ul class="feature-list">
+                        <li>ضمان محرك</li>
+                        <li>صيانة مجانية</li>
+                        <li>دعم فني</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">🚗</span>
+                    </div>
+                    <h3>توصيل مجاني</h3>
+                    <p>توصيل مجاني لجميع أنحاء المملكة بعناية فائقة</p>
+                    <ul class="feature-list">
+                        <li>توصيل آمن</li>
+                        <li>تأمين شامل</li>
+                        <li>تتبع مباشر</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">⏰</span>
+                    </div>
+                    <h3>استجابة سريعة</h3>
+                    <p>فريق دعم متاح 24/7 للإجابة على جميع أسئلتك</p>
+                    <ul class="feature-list">
+                        <li>دعم فوري</li>
+                        <li>إجابات دقيقة</li>
+                        <li>خدمة احترافية</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <span class="feature-icon">🌟</span>
+                    </div>
+                    <h3>سمعة ممتازة</h3>
+                    <p>خبرة 15+ سنة مع أكثر من 500 عميل راضي</p>
+                    <ul class="feature-list">
+                        <li>عملاء سعداء</li>
+                        <li>تقييمات عالية</li>
+                        <li>سمعة متميزة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>تواصل معنا</h2>
+                <p class="section-subtitle">نحن هنا للإجابة على جميع استفساراتك</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-text">
+                            <h4>الهاتف</h4>
+                            <p><a href="tel:920001234">920001234</a></p>
+                            <p class="info-subtitle">متاح طوال أيام الأسبوع</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div class="info-text">
+                            <h4>البريد الإلكتروني</h4>
+                            <p><a href="mailto:info@cars.com">info@cars.com</a></p>
+                            <p class="info-subtitle">الرد خلال ساعات</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h4>العنوان</h4>
+                            <p>الرياض - حي العقيق</p>
+                            <p class="info-subtitle">فرع رئيسي</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">🕐</div>
+                        <div class="info-text">
+                            <h4>ساعات العمل</h4>
+                            <p>من السبت إلى الخميس: 9 ص - 9 م</p>
+                            <p class="info-subtitle">الجمعة: 4 م - 10 م</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            placeholder="اسمك الكامل" 
+                            required
+                            class="form-input"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            placeholder="بريدك الإلكتروني" 
+                            required
+                            class="form-input"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <input 
+                            type="tel" 
+                            placeholder="رقم هاتفك" 
+                            required
+                            class="form-input"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <select class="form-input" required>
+                            <option value="">اختر الموضوع</option>
+                            <option value="سؤال">سؤال عام</option>
+                            <option value="عرض">طلب عرض خاص</option>
+                            <option value="شكوى">شكوى أو اقتراح</option>
+                            <option value="أخرى">أخرى</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <textarea 
+                            placeholder="رسالتك..." 
+                            rows="6" 
+                            required
+                            class="form-input"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit">
+                        <span>إرسال الرسالة</span>
+                        <span class="submit-icon">📬</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>اشترك في نشرتنا البريدية</h2>
+                <p>احصل على أحدث العروض والسيارات الجديدة مباشرة في بريدك</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">اشترك الآن</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>عن المتجر</h4>
+                    <p>متجر السيارات الفاخرة الرائد في المملكة العربية السعودية منذ 2008</p>
+                </div>
+                <div class="footer-section">
+                    <h4>الروابط السريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#cars">السيارات</a></li>
+                        <li><a href="#features">المميزات</a></li>
+                        <li><a href="#contact">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>متابعنا</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>الدفع والتوصيل</h4>
+                    <div class="payment-methods">
+                        <span>💳</span>
+                        <span>🏦</span>
+                        <span>📱</span>
+                        <span>💰</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 متجر السيارات الفاخرة. جميع الحقوق محفوظة.</p>
+                <div class="footer-links">
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">شروط الاستخدام</a>
+                    <a href="#">سياسة الاسترجاع</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scrollToTop">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
